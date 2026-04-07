@@ -1,0 +1,8 @@
+src/components/knowledge/KnowledgeBasePanel.tsx(2,10): error TS6133: 'X' is declared but its value is never read.
+src/components/knowledge/KnowledgeBasePanel.tsx(2,27): error TS6133: 'ToggleLeft' is declared but its value is never read.
+src/components/tickets/TicketDetail.tsx(10,27): error TS6133: 'isKBPanelOpen' is declared but its value is never read.
+src/components/tickets/TicketDetail.tsx(26,23): error TS6133: 'message' is declared but its value is never read.
+src/components/tickets/TicketMeta.tsx(5,1): error TS6133: 'StatusBadge' is declared but its value is never read.
+src/components/tickets/TicketMeta.tsx(61,22): error TS6133: 'setAssignedTo' is declared but its value is never read.
+src/components/tickets/TicketMeta.tsx(65,16): error TS6133: 'setTags' is declared but its value is never read.
+src/components/tickets/TicketModal.tsx(2,26): error TS6133: 'ToggleLeft' is declared but its value is never read.
